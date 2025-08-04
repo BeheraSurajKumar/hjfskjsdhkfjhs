@@ -68,7 +68,7 @@ export default function Experience() {
       </div>
 
       <div className="sm:w-[70%] w-[90%]">
-        <ol className="relative border-s border-gray-400 ml-6 sm:ml-4">
+        <ol className="relative border-s border-gray-400 ml-4 sm:ml-6">
           {experienceData.map((item, idx) => (
             <li key={idx} className="mb-10 ms-10">
               <span className="absolute flex items-center justify-center w-10 h-10 bg-white rounded-full -start-5 ring-8 ring-white">
@@ -79,11 +79,11 @@ export default function Experience() {
                   height={40}
                 />
               </span>
-              <div className="flex flex-row justify-between items-center">
-                <h3 className="flex items-center mb-1 text-lg font-semibold text-black">
+              <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-y-1 sm:gap-y-0">
+                <h3 className="text-lg font-semibold text-black">
                   {item.company} - {item.role}
                 </h3>
-                <h3 className="flex items-center mb-1 text-lg font-semibold text-black">
+                <h3 className="text-lg font-semibold text-black sm:text-right">
                   {item.location}
                 </h3>
               </div>
